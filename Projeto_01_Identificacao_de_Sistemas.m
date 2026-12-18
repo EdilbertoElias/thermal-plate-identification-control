@@ -3,7 +3,6 @@ clc
 
 %% PROJETO 01- IDENTIFICACAO DE SISTEMAS
 % Nome: Edilberto Elias Xavier Junior
-% Matricula: 120210134
 % Turma: 02
 
 %% EXTRAÇÃO DE DADOS
@@ -307,7 +306,6 @@ display(G22);
 
 %% PROJETO 2 - CONTROLADOR PID
 % Nome: Edilberto Elias Xavier Junior
-% Matricula: 120210134
 % Turma: 02
 
 %% MÉTODO SIMC PARA G11 e G22

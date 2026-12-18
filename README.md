@@ -5,7 +5,6 @@
 Projeto de identificação e controle de sistemas para uma placa térmica com duas malhas de realimentação. O trabalho abrange a análise experimental de dados coletados, identificação de parâmetros de um modelo FOPTD (First-Order Plus Time Delay) e simulação do sistema no Simulink.
 
 **Autor:** Edilberto Elias Xavier Junior  
-**Matrícula:** 120210134  
 **Turma:** 02
 
 ---
